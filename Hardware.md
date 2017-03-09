@@ -11,5 +11,5 @@ Sample:
 **%MY_QUARTUS_PATH% **   _C:\intelFPGA_lite\16.1\quartus\bin64_  
 **%MY_WORKLIB_PATH%**    _C:\C:\worklib_  
 
-For simulation, start ModelSim with the Shortcut and use the tcl script _CompSim.do_.
+For simulation, start ModelSim with the Shortcut and use the tcl script _CompSim.do_.  
 Usage: _do CompSim.do_
