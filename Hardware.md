@@ -8,7 +8,7 @@ To start simulation and synthesis you have to set following environmental variba
 
 Sample:  
 **%MY_MODELSIM_PATH%**   _C:\intelFPGA_lite\16.1\modelsim_ase\win32aloem_  
-**%MY_QUARTUS_PATH% **   _C:\intelFPGA_lite\16.1\quartus\bin64_  
+**%MY_QUARTUS_PATH%**    _C:\intelFPGA_lite\16.1\quartus\bin64_  
 **%MY_WORKLIB_PATH%**    _C:\C:\worklib_  
 
 For simulation, start ModelSim with the Shortcut and use the tcl script _CompSim.do_.  
