@@ -3,7 +3,7 @@
 To start simulation and synthesis you have to set following environmental varibales:
 
 * **%MY_MODELSIM_PATH%**   Path to the modelsim directory
-* **%MY_QUARTUS_PATH% **   Path to the quartus directory
+* **%MY_QUARTUS_PATH%**    Path to the quartus directory
 * **%MY_WORKLIB_PATH%**    Path were you want modelsim to place the worklib
 
 Sample:
