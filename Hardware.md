@@ -1,4 +1,4 @@
-#VHDL Designs
+# VHDL Designs
 
 To start simulation and synthesis you have to set following environmental varibales:
 
